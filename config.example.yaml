@@ -1,0 +1,2 @@
+host: 127.0.0.1 # Replace with 0.0.0.0 for listening
+port: 8000 # Change to anything
